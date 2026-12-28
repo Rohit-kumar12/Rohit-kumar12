@@ -8,28 +8,34 @@
 
 ## About me
 
-I'm a DevOps Engineer based in Bengaluru, India, focused on building reliable, scalable and secure cloud-native infrastructure across AWS and Azure. My work spans production Kubernetes platforms, infrastructure as code, GitOps, CI/CD, cloud security and observability.
-
-I'm particularly interested in Site Reliability Engineering, Platform Engineering and AI infrastructure, including GPU-enabled Kubernetes and LLM inference.
+- 🔭 DevOps Engineer working on cloud-native infrastructure across AWS and Azure.
+- ⚙️ Passionate about Kubernetes, infrastructure automation, GitOps and building reliable systems.
+- 🌱 Currently exploring Site Reliability Engineering, Platform Engineering and AI Infrastructure.
+- 👯 Open to collaborating on cloud-native and open-source DevOps projects.
+- 💬 Ask me about Kubernetes, Terraform, AWS, Azure and CI/CD.
 
 ## Engineering impact
 
-| Area | Impact |
-| --- | --- |
-| Infrastructure automation | Terraform modules adopted by 10+ teams; environment provisioning reduced from 5 days to 1 |
-| Kubernetes reliability | 10+ production AKS/EKS clusters supporting 50+ services |
-| Configuration management | Ansible automation reduced monthly patching effort from 10 hours to 2 |
-| GitOps & CI/CD | Accelerated releases by 20% using Argo CD and GitHub Actions |
-| Autoscaling | Supported 3x traffic spikes while reducing idle compute costs by 30% |
-| Observability | Datadog monitoring reduced mean time to detection by half |
+<table width="100%">
+  <tr>
+    <td width="50%"><h2>10+</h2>Production clusters</td>
+    <td width="50%"><h2>50+</h2>Services</td>
+  </tr>
+  <tr>
+    <td><h2>80%</h2>Reduction in infrastructure provisioning time</td>
+    <td><h2>30%</h2>Idle compute cost reduction</td>
+  </tr>
+  <tr>
+    <td><h2>20%</h2>Faster releases</td>
+    <td><h2>50%</h2>Reduced detection time</td>
+  </tr>
+</table>
 
 ## Technical toolkit
 
 **Cloud & Security**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square) ![EKS](https://img.shields.io/badge/EKS-FF9900?style=flat-square&logo=amazoneks&logoColor=white) ![AKS](https://img.shields.io/badge/AKS-0078D4?style=flat-square&logo=kubernetes&logoColor=white)
-
-VPC, IAM, GuardDuty, Security Hub, cloud networking
 
 **Containers & Orchestration**
 
@@ -51,47 +57,11 @@ VPC, IAM, GuardDuty, Security Hub, cloud networking
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square)
 
-## Featured project — AI Infrastructure on Azure AKS
-
-Deployed Qwen2.5-7B-Instruct-AWQ inference on GPU-enabled Azure Kubernetes Service using vLLM, Helm and the NVIDIA GPU Operator.
-
-- Provisioned dedicated GPU node pools with Terraform.
-- Configured Kubernetes GPU resource scheduling and workload placement.
-- Exposed an OpenAI-compatible inference API.
-
-```mermaid
-flowchart TD
-    T[Terraform] --> A[Azure AKS]
-    A --> G[Dedicated GPU node pool]
-    N[NVIDIA GPU Operator] --> G
-    H[Helm] --> V[vLLM inference workload]
-    G --> V
-    V --> M[Qwen2.5-7B-Instruct-AWQ]
-    C[API client] --> V
-```
-
-## Current focus
-
-- Production Kubernetes reliability, autoscaling and policy enforcement
-- Reusable infrastructure automation and GitOps workflows
-- AI infrastructure and GPU workload orchestration
-- MCP-based infrastructure code review and DevOps automation
-
 ## Certifications
 
-- **AWS Certified Solutions Architect – Associate**
-- **Cisco Certified Network Associate (CCNA)**
+- AWS Certified Solutions Architect – Associate
+- Cisco Certified Network Associate (CCNA)
 
-## Professional experience
-
-| Role | Company | Period |
-| --- | --- | --- |
-| DevOps Engineer | Epicor | May 2025 – Present |
-| Associate DevOps Engineer | Solytics Partners | Jun 2024 – May 2025 |
-| DevOps Intern | Solytics Partners | Dec 2023 – Jun 2024 |
-
-## Let's connect
-
-I'm interested in connecting with engineers working on DevOps, SRE, cloud platforms and AI infrastructure.
-
-[LinkedIn](https://www.linkedin.com/in/rohitkumarsahoo/) · [Email](mailto:rohitkumarsahoo038@gmail.com)
+<p align="center">
+  <i>Automate everything. Build reliable systems. Keep learning.</i>
+</p>
